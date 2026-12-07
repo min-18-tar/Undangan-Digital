@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p dist && cp online_viewer_net.html dist/index.html"
+  publish = "dist"
